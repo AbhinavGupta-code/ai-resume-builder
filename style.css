@@ -1,0 +1,19 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+#resume-box {
+  min-height: 400px;
+  border-radius: 8px;
+}
+
+/* Make inputs look a bit nicer */
+input, textarea {
+    border-radius: 6px !important;
+    padding: 10px !important;
+}
+
+/* Heading style in preview */
+#resume-box h2 {
+    letter-spacing: 1px;
+}
